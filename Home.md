@@ -1,1 +1,4 @@
 # Welcome to the JavaFx-LoginTemplate wiki!
+Link for JDBC Driver: [MySQL  JDBC Driver](https://dev.mysql.com/downloads/connector/j/5.1.html)
+Link for e(fx)clipse Plugin: [e(fx)clipse](http://download.eclipse.org/efxclipse/updates-released/2.3.0/site/)
+Link for Gluon Scene Builder: [Scene Builder](http://gluonhq.com/products/scene-builder/#download)
