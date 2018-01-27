@@ -1,0 +1,1 @@
+![Login Page](https://github.com/amanovishnu/JavaFx-LoginTemplate/blob/master/Snapshots/CreateAccount.JPG)Welcome to the JavaFx-LoginTemplate wiki!
